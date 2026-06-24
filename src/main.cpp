@@ -89,6 +89,7 @@ void loop()
   solid(CRGB::White, "WHITE");
   FastLED.clear(false);
   logMuxValues();
+  /* POWER OFF ENABLE ON DEV BUTTON
   if (mux.getValue(0))
   {
     digitalWrite(PWR_ON_EN, false);
@@ -96,7 +97,7 @@ void loop()
   else
   {
     digitalWrite(PWR_ON_EN, true);
-  }
+  }*/
   Serial.print("PWR button: ");
   Serial.println(digitalRead(PWR_SENSE));
 

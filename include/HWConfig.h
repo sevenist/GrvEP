@@ -1,7 +1,8 @@
 #define NUM_LEDS 36 // set to how many LEDs are on your strip
 
 //#define DATA_PIN GPIO_NUM_14
-#define BRIGHTNESS 55 // 0-255; keep low for a first test
+#define BRIGHTNESS 40
+ // 0-255; keep low for a first test
 
 //multiplexer Pin Config : 
 #define MUX_S0      GPIO_NUM_18 //18
@@ -24,4 +25,8 @@
 
 #define JOYY GPIO_NUM_1
 #define JOYX GPIO_NUM_2
+
+#define I2S_SCK GPIO_NUM_10
+#define I2S_DOUT GPIO_NUM_8
+#define I2S_LRCK GPIO_NUM_7
 
